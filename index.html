@@ -1,10 +1,10 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#06070D"><title>Сон Джин Ву против Бера · Остров Чеджу</title><link rel="canonical" href="https://overman775.github.io/jeju-threejs/">
-<meta name="description" content="Интерактивный бой в 3D без звука. Смотрите с камеры постановщика или меняйте ракурс прямо во время боя.">
+<meta name="description" content="Интерактивный бой в 3D со звуком. Смотрите с камеры постановщика или меняйте ракурс прямо во время боя.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://overman775.github.io/jeju-threejs/">
 <meta property="og:title" content="Остров Чеджу · Сон Джин Ву против Бера">
-<meta property="og:description" content="Интерактивный бой в 3D без звука. Смотрите с камеры постановщика или меняйте ракурс прямо во время боя.">
+<meta property="og:description" content="Интерактивный бой в 3D со звуком. Смотрите с камеры постановщика или меняйте ракурс прямо во время боя.">
 <meta property="og:image" content="https://overman775.github.io/jeju-threejs/cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,9 +46,9 @@ ol{padding:0;margin:10px 0 0;list-style:none;max-height:25vh;overflow:auto}li bu
 @media(max-width:355px){#toolbar{gap:1px}.timer{font-size:10px}}
 </style></head>
 <body class="cover"><main id="stage"><canvas id="film" aria-label="Трёхмерная анимация боя"></canvas>
-<audio preload="auto" id="audio" ></audio>
+<audio preload="auto" id="audio" src="https://github.com/Overman775/jeju-threejs/releases/download/v1.0.0/jeju.m4a"></audio>
 <div id="matte"></div>
-<header><span class="label">ОСТРОВ ЧЕДЖУ</span><h1>СОН ДЖИН ВУ <i> / </i> БЕР</h1><button id="start"><svg viewBox="0 0 24 24"><path d="M6 4L20 12L6 20Z" fill="currentColor"/></svg>Смотреть бой без звука</button></header><a id="gallery" href="models.html">Персонажи в 3D <span aria-hidden="true">↗</span></a>
+<header><span class="label">ОСТРОВ ЧЕДЖУ</span><h1>СОН ДЖИН ВУ <i> / </i> БЕР</h1><button id="start"><svg viewBox="0 0 24 24"><path d="M6 4L20 12L6 20Z" fill="currentColor"/></svg>Смотреть бой</button></header><a id="gallery" href="models.html">Персонажи в 3D <span aria-hidden="true">↗</span></a>
 <div id="live" aria-live="polite"></div>
 <section id="info" hidden><div><strong id="number"></strong><button id="close" aria-label="Закрыть">×</button></div><p id="desc"></p><p id="sound"></p>
 <nav><button id="prev">← Назад</button><button id="next">Дальше →</button></nav><ol></ol></section>
